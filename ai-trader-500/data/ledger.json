@@ -275,6 +275,52 @@
         "source_checked_date": "2026-11-24",
         "settlement_type": "paper_trade_only"
       }
+    },
+    {
+      "id": "20261130-am-1306-buy-1200",
+      "decision_at_jst": "2026-11-30T07:05:05+09:00",
+      "date": "2026-11-30",
+      "slot": "morning",
+      "code": "1306",
+      "name": "NEXT FUNDS TOPIX連動型上場投信",
+      "side": "buy",
+      "quantity": 1200,
+      "order_type": "limit",
+      "session": "TSE_DAY",
+      "time_in_force": "DAY",
+      "reference_close_jpy": 401.4,
+      "reference_close_date": "2026-11-27",
+      "daily_price_limit_upper_jpy": 481.4,
+      "daily_price_limit_lower_jpy": 321.4,
+      "daily_limit_range_jpy": 80,
+      "buying_power_hold_jpy": 480000,
+      "limit_price_jpy": 400,
+      "status": "planned",
+      "decision_sources": [
+        "https://www.jpx.co.jp/calendar/index.html",
+        "https://github.com/seikoubon/seikoubon.github.io/blob/main/ai-trader-500/research/weekend-2026-11-28.md",
+        "https://zai.diamond.jp/articles/-/499842",
+        "https://nikkeiyosoku.com/nikkeisakimonochart/fx_range/fx_range/usdjpy/",
+        "https://finance.yahoo.co.jp/quote/1306.T",
+        "https://nextfunds.jp/en/lineup/1306/",
+        "https://www.jpx.co.jp/equities/trading/domestic/06.html",
+        "https://www.jpx.co.jp/equities/products/etfs/trading/index.html",
+        "https://www.smtg.jp/investors/news/2026",
+        "https://finance.yahoo.co.jp/quote/8309.T",
+        "https://finance.yahoo.co.jp/quote/3321.T",
+        "https://finance.yahoo.co.jp/quote/296A.T",
+        "https://finance.yahoo.co.jp/quote/9009.T"
+      ],
+      "reason": [
+        "11/27米国株はダウ+1.18%、S&P500+1.60%、NASDAQ+2.31%、SOX+4.69%。大阪日経先物12月限は11/28 06:00に58,970円（11/27日中終値比+140円、+0.24%）。週末ドル円159.58円。反発は広がったが金利上昇もあり、高寄りを追わない。",
+        "11/27のTOPIXは+1.73%、1306は終値401.4円・夜間PTS401円（23:53）、出来高14,016,470口。個別決算材料の織込み・収益持続性の不確実性に対し、広範なTOPIXへの分散を選択する。400円は前営業日終値比約0.35%安で、これを超える価格では買わない。",
+        "現金比率82.65%と高く、反発局面での機会損失と個別株集中を抑えるため、初期資金の9.6%に限定して1,200口を買い指値。売買単位10口、通常値幅321.4〜481.4円、最大拘束480,000円、他の未確定買い拘束0円、拘束後余力3,498,250円。"
+      ],
+      "review_condition": "当日400円以下に到達しなければ失効。約定後はTOPIXの反発失速、米国金利・円相場・信用環境の悪化を再評価。8309のCET1、与信費用、政策株売却益を除く利益と株主還元方針に悪化があれば売却を検討。",
+      "fill_price_jpy": null,
+      "fill_date": null,
+      "fill_source_url": null,
+      "notes": "仮想現物注文のみ。売買単位10口、1,200口は120単位。始値が400円以下なら始値、そうでなく安値400円以下なら400円で全口仮想約定、未到達はunfilled、価格不足はpending_unverified。従来台帳同様、売買手数料・税は未計上。現金・保有・評価の変更なし。"
     }
   ],
   "equity_history": [
@@ -960,15 +1006,43 @@
         "https://finance.yahoo.co.jp/quote/998407.O/history",
         "https://s.kabutan.jp/news/n202611270802/"
       ]
+    },
+    {
+      "id": "decision-20261130-am",
+      "time_jst": "2026-11-30T07:05:05+09:00",
+      "type": "decision",
+      "title": "11月30日朝：1306を400円で1,200口指値買い、8309継続保有",
+      "body": "私は11月30日07:05 JSTにTOPIX連動型上場投信(1306)1,200口を400円の当日限り買い指値とし、8309を500株継続保有する。1. 11/27米国株はダウ+1.18%、S&P500+1.60%、NASDAQ+2.31%、SOX+4.69%。大阪日経先物12月限は11/28 06:00に58,970円（11/27日中終値比+140円、+0.24%）。週末ドル円159.58円。反発は広がったが金利上昇もあり、高寄りを追わない。 2. 11/27のTOPIXは+1.73%、1306は終値401.4円・夜間PTS401円（23:53）、出来高14,016,470口。個別決算材料の織込み・収益持続性の不確実性に対し、広範なTOPIXへの分散を選択する。400円は前営業日終値比約0.35%安で、これを超える価格では買わない。 3. 現金比率82.65%と高く、反発局面での機会損失と個別株集中を抑えるため、初期資金の9.6%に限定して1,200口を買い指値。売買単位10口、通常値幅321.4〜481.4円、最大拘束480,000円、他の未確定買い拘束0円、拘束後余力3,498,250円。 11/28週末レポートを読了し、8309の9月末CET1比率10.78%（6月末11.06%）、安定調達比率118.9%（同113.9%）を同レポートから確認。公式IR一覧では11/26が最新掲載、比率の原PDFは今回取得失敗のため数値の独立再検証は未完。11/27終値1,670.5円、PTS1,669円、予想PER11.00倍、配当利回り3.05%。利益・還元の既存仮説を撤回する新材料は確認できず、資本比率の低下から買い増しもしない。新規個別候補は3321終値1,748円（従来指値1,600円を引き上げる新材料なし）、296A終値943円（修正EPS43.85円に対しPER約21.5倍、配当性向高い）、9009終値1,563.5円・PTS1,651円（+5.60%、資産売却益中心の修正）、7806は週末レポート上で買い戻し枠0.76%と小さく新規買い見送り。今朝の新たなドル円実値・寄り前気配は未確認、週末値と先物を用いた。JPX営業日、週明け初日。11/27確定資産4,813,500円、現金3,978,250円、8309評価835,250円。今日の約定・価格・損益は未確定。",
+      "order_ids": [
+        "20261130-am-1306-buy-1200"
+      ],
+      "sources": [
+        "https://www.jpx.co.jp/calendar/index.html",
+        "https://github.com/seikoubon/seikoubon.github.io/blob/main/ai-trader-500/research/weekend-2026-11-28.md",
+        "https://zai.diamond.jp/articles/-/499842",
+        "https://nikkeiyosoku.com/nikkeisakimonochart/fx_range/fx_range/usdjpy/",
+        "https://finance.yahoo.co.jp/quote/1306.T",
+        "https://nextfunds.jp/en/lineup/1306/",
+        "https://www.jpx.co.jp/equities/trading/domestic/06.html",
+        "https://www.jpx.co.jp/equities/products/etfs/trading/index.html",
+        "https://www.smtg.jp/investors/news/2026",
+        "https://finance.yahoo.co.jp/quote/8309.T",
+        "https://finance.yahoo.co.jp/quote/3321.T",
+        "https://finance.yahoo.co.jp/quote/296A.T",
+        "https://finance.yahoo.co.jp/quote/9009.T"
+      ],
+      "review_condition": "当日400円以下に到達しなければ失効。約定後はTOPIXの反発失速、米国金利・円相場・信用環境の悪化を再評価。8309のCET1、与信費用、政策株売却益を除く利益と株主還元方針に悪化があれば売却を検討。"
     }
   ],
   "last_decision": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "slot": "morning",
-    "time_jst": "2026-11-27T07:02:40+09:00",
-    "order_ids": [],
-    "status": "no_trade",
-    "action": "hold"
+    "time_jst": "2026-11-30T07:05:05+09:00",
+    "order_ids": [
+      "20261130-am-1306-buy-1200"
+    ],
+    "status": "planned",
+    "action": "buy"
   },
   "last_settlement": {
     "date": "2026-11-27",
@@ -1634,6 +1708,49 @@
         "no_actual_trade": true
       },
       "note": "私は朝07:02に決めた新規売買見送りを維持し、三井住友トラストグループ(8309)500株を継続保有した。新規注文・約定・実現損益は0。東証15:30終値1,670.5円（前日比+40円）、評価額835,250円、含み損49,500円。現金3,978,250円、総資産4,813,500円（前営業日比+20,000円、開始比−186,500円・−3.73%）。本日は資産増加、取引の勝敗はなし。日経平均58,711.11、TOPIX3,815.20の大引けと11/13基準値を確認し換算。朝の理由は変更しない。税・手数料未計上。"
+    },
+    {
+      "id": "morning-20261130",
+      "time_jst": "2026-11-30T07:05:05+09:00",
+      "slot": "morning",
+      "status": "completed",
+      "order_ids": [
+        "20261130-am-1306-buy-1200"
+      ],
+      "sources": [
+        "https://www.jpx.co.jp/calendar/index.html",
+        "https://github.com/seikoubon/seikoubon.github.io/blob/main/ai-trader-500/research/weekend-2026-11-28.md",
+        "https://zai.diamond.jp/articles/-/499842",
+        "https://nikkeiyosoku.com/nikkeisakimonochart/fx_range/fx_range/usdjpy/",
+        "https://finance.yahoo.co.jp/quote/1306.T",
+        "https://nextfunds.jp/en/lineup/1306/",
+        "https://www.jpx.co.jp/equities/trading/domestic/06.html",
+        "https://www.jpx.co.jp/equities/products/etfs/trading/index.html",
+        "https://www.smtg.jp/investors/news/2026",
+        "https://finance.yahoo.co.jp/quote/8309.T",
+        "https://finance.yahoo.co.jp/quote/3321.T",
+        "https://finance.yahoo.co.jp/quote/296A.T",
+        "https://finance.yahoo.co.jp/quote/9009.T"
+      ],
+      "checks": {
+        "trading_day": true,
+        "before_market_open": true,
+        "previous_settlement_loaded": true,
+        "prior_morning_duplicate": false,
+        "weekend_report_required": true,
+        "weekend_report_read": true,
+        "holdings_reviewed": true,
+        "new_candidates_reviewed": true,
+        "us_market_close_verified": true,
+        "overnight_futures_final_close_verified": true,
+        "capital_disclosure_numeric_verification_complete": false,
+        "current_monday_fx_verified": false,
+        "lot_size_ok": true,
+        "buying_power_ok": true,
+        "price_limit_ok": true,
+        "no_actual_trade": true
+      },
+      "note": "私は11月30日07:05 JSTにTOPIX連動型上場投信(1306)1,200口を400円の当日限り買い指値とし、8309を500株継続保有する。1. 11/27米国株はダウ+1.18%、S&P500+1.60%、NASDAQ+2.31%、SOX+4.69%。大阪日経先物12月限は11/28 06:00に58,970円（11/27日中終値比+140円、+0.24%）。週末ドル円159.58円。反発は広がったが金利上昇もあり、高寄りを追わない。 2. 11/27のTOPIXは+1.73%、1306は終値401.4円・夜間PTS401円（23:53）、出来高14,016,470口。個別決算材料の織込み・収益持続性の不確実性に対し、広範なTOPIXへの分散を選択する。400円は前営業日終値比約0.35%安で、これを超える価格では買わない。 3. 現金比率82.65%と高く、反発局面での機会損失と個別株集中を抑えるため、初期資金の9.6%に限定して1,200口を買い指値。売買単位10口、通常値幅321.4〜481.4円、最大拘束480,000円、他の未確定買い拘束0円、拘束後余力3,498,250円。 11/28週末レポートを読了し、8309の9月末CET1比率10.78%（6月末11.06%）、安定調達比率118.9%（同113.9%）を同レポートから確認。公式IR一覧では11/26が最新掲載、比率の原PDFは今回取得失敗のため数値の独立再検証は未完。11/27終値1,670.5円、PTS1,669円、予想PER11.00倍、配当利回り3.05%。利益・還元の既存仮説を撤回する新材料は確認できず、資本比率の低下から買い増しもしない。新規個別候補は3321終値1,748円（従来指値1,600円を引き上げる新材料なし）、296A終値943円（修正EPS43.85円に対しPER約21.5倍、配当性向高い）、9009終値1,563.5円・PTS1,651円（+5.60%、資産売却益中心の修正）、7806は週末レポート上で買い戻し枠0.76%と小さく新規買い見送り。今朝の新たなドル円実値・寄り前気配は未確認、週末値と先物を用いた。JPX営業日、週明け初日。11/27確定資産4,813,500円、現金3,978,250円、8309評価835,250円。今日の約定・価格・損益は未確定。"
     }
   ],
   "data_quality": "2026-11-13 16:04 JST: 寄成500株は市場の初回売買09:05の始値1769.5円、同日終値1786.5円を出典つきで確認。値幅制限±400円、拘束額1044750円と現金余力も検証。朝判断は不変。日経平均61142.35・TOPIX3941.57を開始日終値として記録。手数料設定なし、税・手数料未計上。 2026-11-16 16:05 JST: 6258の初回09:14始値3600円・15:30終値3350円、8309終値1786.5円、日経平均59662.02・TOPIX3901.37を公開元で照合。成行拘束額790000円に対し事前資金4115250円あり。手数料・税は未計上。 2026-11-17 16時台JST: 朝の独立判断はno_trade・注文0件。JPX営業日と8309/6258の15:30東証終値1712円/3120円、指数日経平均58860.43・TOPIX3840.02をYahoo!ファイナンスと株探の当日値で確認した。始値・値幅制限による新規約定検証は注文がないため対象外。現金・数量不変、手数料・税未計上。基準日2026-11-13の指数値はYahoo!ファイナンスの時系列で確認。 2026-11-18 15:59 JST: 11/18の朝はno_trade、注文0件。JPX 2026年休業日一覧から営業日と確認。Yahoo!ファイナンスの15:30東証終値8309=1697.5円、6258=3200円、日経平均59024.28、TOPIX3824.00を確認。開始日11/13の記録済み確定ベンチマーク値に基づき換算。現金・株数不変。手数料・税未計上。 2026-11-19 16時台JST: 11/19はJPX営業日。朝はno_trade、注文0件。株探の当日15:30値8309=1716円、Yahoo!ファイナンスの当日15:30値6258=3105円を確認。フィスコの15:35の当日大引け速報で日経平均59444.21、TOPIX3822.47を照合。開始日11/13ベンチマーク値を継承し換算。現金と数量は変更なし、手数料・税未計上。 2026-11-20 16:00 JST: 11/20はJPX営業日。朝07:01記録済み6258売り200株の東証始値2915円（高3000/安2815/終2837）を株探で確認、同時にYahoo!終値2837円を照合。前日終値3105円からの値幅下限2405円に届かず、保有数量200・単元100を満たす。正確な初回売買時刻は未確認（仮定しない）。寄成売り583000円、実現損失137000円。8309は株探・Yahoo!の15:30東証終値1650.5円で評価。日経平均56436.65、TOPIX3674.22はフィスコ15:31大引け速報で照合。現金3978250円、残高8309 500株、総資産4803500円。手数料・税未計上。 2026-11-24 15:56 JST開始の引け後照合: JPX営業日確認。3321の東証始値1701・高値1732・安値1651・終値1720、値幅1179〜1779をYahoo!で確認し松井証券の場中値・単元100株とも照合。朝の300株1600円買い指値は未到達で失効。資金拘束480000円と現金3978250円を確認。8309終値1678円、日経平均58644.63（日経公式大引け）、TOPIX3764.88（Yahoo!15:30と株探15:47記事）を確認。11/13基準日経61142.35（株探）、TOPIX3941.57（Yahoo!時系列）を再確認。総資産4817250円、手数料・税未計上。 2026-11-25 16:00 JST開始の引け後照合: JPX営業日、朝07:02のno_trade・注文0件を確認。8309の11/25東証15:30終値1,637.5円を株探当日日足とYahoo!時系列ページ15:30表示で照合。日経公式大引け57,011.62、TOPIX3,746.20をDZH 15:40記事・Yahoo!15:30表示で確認。11/13基準値61142.35・3941.57を岩井コスモ証券大引け記事で再確認。現金・数量不変、総資産4,797,000円、手数料・税未計上。 2026-11-26 15:57 JST引け後照合: JPX営業日、朝07:01のno_trade・注文0件を確認。8309の東証15:30終値1,630.5円をYahoo!時系列ページの当日現在値と株探基本情報の15:30値で照合（株探日足ページは前場時点であったため不採用）。日経公式大引け57,499.16、TOPIX3,750.40をYahoo!15:30表示で確認。11/13基準値61,142.35・3,941.57を株探フィスコ記事で再確認。現金・数量不変、総資産4,793,500円、手数料・税未計上。 2026-11-27 16:00 JST引け後照合: JPX営業日、朝07:02のno_trade・注文0件を確認。8309の東証15:30終値1,670.5円を株探11/27株価情報とYahoo!時系列ページの15:30表示で照合。日経公式大引け58,711.11、TOPIX3,815.20をYahoo!15:30表示およびフィスコ15:31速報で確認。11/13基準値61,142.35・3,941.57をYahoo!両指数の時系列で再確認。現金・数量不変、総資産4,813,500円、手数料・税未計上。",
