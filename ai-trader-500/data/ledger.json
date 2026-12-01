@@ -13,10 +13,10 @@
       "quantity": 500,
       "average_cost_jpy": 1769.5,
       "acquisition_cost_jpy": 884750,
-      "market_price_jpy": 1699.5,
-      "market_value_jpy": 849750,
-      "unrealized_pnl_jpy": -35000,
-      "price_date": "2026-11-30",
+      "market_price_jpy": 1739,
+      "market_value_jpy": 869500,
+      "unrealized_pnl_jpy": -15250,
+      "price_date": "2026-12-01",
       "source_url": "https://finance.yahoo.co.jp/quote/8309.T"
     }
   ],
@@ -370,7 +370,7 @@
       "daily_limit_range_jpy": 80,
       "buying_power_hold_jpy": 487800,
       "limit_price_jpy": 406.5,
-      "status": "planned",
+      "status": "unfilled",
       "decision_sources": [
         "https://www.jpx.co.jp/corporate/about-jpx/calendar/",
         "https://fx.minkabu.jp/news/385800",
@@ -394,7 +394,38 @@
       "fill_price_jpy": null,
       "fill_date": null,
       "fill_source_url": null,
-      "notes": "仮想現物注文のみ。10口単位。始値<=406.5なら始値、そうでなく当日安値<=406.5なら406.5円で全口、未到達ならunfilled、価格不足ならpending_unverified。税・手数料未計上。現金・保有・評価は変更なし。"
+      "notes": "仮想現物注文のみ。10口単位。始値<=406.5なら始値、そうでなく当日安値<=406.5なら406.5円で全口、未到達ならunfilled、価格不足ならpending_unverified。税・手数料未計上。現金・保有・評価は変更なし。 12/1引け後: 東証始値407.6円（09:00）、高値411.5円、安値406.6円、15:30終値411円。406.5円に0.1円届かず当日失効、仮想約定0口。PTS安値406.5円は対象外。拘束487,800円解除、現金・株数不変。",
+      "fill_quantity": 0,
+      "close_price_jpy": 411,
+      "close_date": "2026-12-01",
+      "close_source_url": "https://quote.nomura.co.jp/nomura/cgi-bin/parser.pl?MKTN=T&QCODE=1306&TEMPLATE=nomura_tp_kabu_01",
+      "fill_validation": {
+        "trading_day_source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/",
+        "price_source_url": "https://quote.nomura.co.jp/nomura/cgi-bin/parser.pl?MKTN=T&QCODE=1306&TEMPLATE=nomura_tp_kabu_01",
+        "confirmation_source_url": "https://finance.yahoo.co.jp/quote/1306.T",
+        "price_limit_jpx_url": "https://www.jpx.co.jp/equities/trading/domestic/06.html",
+        "lot_size_source_url": "https://nextfunds.jp/lineup/1306/",
+        "previous_close_jpy": 407.9,
+        "daily_limit_down_jpy": 327.9,
+        "daily_limit_up_jpy": 487.9,
+        "opening_price_jpy": 407.6,
+        "day_high_jpy": 411.5,
+        "day_low_jpy": 406.6,
+        "day_close_jpy": 411,
+        "first_print_at": "09:00",
+        "limit_price_jpy": 406.5,
+        "limit_reached": false,
+        "buying_power_hold_jpy": 487800,
+        "buying_power_available_before_order_jpy": 3978250,
+        "buying_power_ok": true,
+        "stock_lot_size": 10,
+        "lot_size_ok": true,
+        "order_recorded_before_market_open": true,
+        "source_checked_date": "2026-12-01",
+        "source_checked_at_jst": "2026-12-01T16:00:53+09:00",
+        "settlement_type": "paper_trade_only",
+        "notes": "野村證券の東証15:30データを採用。株探のPTS安値406.5円は東証注文の判定対象外。"
+      }
     }
   ],
   "equity_history": [
@@ -723,6 +754,45 @@
         "topix_baseline_source_url": "https://s.kabutan.jp/news/n202611131090/"
       },
       "source_checked_at_jst": "2026-11-30T15:58:27+09:00"
+    },
+    {
+      "date": "2026-12-01",
+      "phase": "close",
+      "cash_jpy": 3978250,
+      "holdings_value_jpy": 869500,
+      "total_jpy": 4847750,
+      "topix_equivalent_jpy": 4953623,
+      "nikkei_equivalent_jpy": 4935683,
+      "price_status": "confirmed_close",
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/",
+        "https://www.jpx.co.jp/equities/trading/domestic/06.html",
+        "https://nextfunds.jp/lineup/1306/",
+        "https://quote.nomura.co.jp/nomura/cgi-bin/parser.pl?MKTN=T&QCODE=1306&TEMPLATE=nomura_tp_kabu_01",
+        "https://finance.yahoo.co.jp/quote/1306.T",
+        "https://s.kabutan.jp/stocks/1306/",
+        "https://finance.yahoo.co.jp/quote/8309.T",
+        "https://s.kabutan.jp/stocks/8309/",
+        "https://indexes.nikkei.co.jp/nkave",
+        "https://finance.yahoo.co.jp/quote/998405.T",
+        "https://finance.yahoo.co.jp/quote/998407.O/history",
+        "https://finance.yahoo.co.jp/quote/998405.T/history"
+      ],
+      "price_date": "2026-12-01",
+      "baseline_date": "2026-11-13",
+      "realized_pnl_today_jpy": 0,
+      "realized_pnl_cumulative_jpy": -137000,
+      "unrealized_pnl_jpy": -15250,
+      "benchmarks": {
+        "nikkei_close": 60355.85,
+        "topix_close": 3905.01,
+        "nikkei_source_url": "https://indexes.nikkei.co.jp/nkave",
+        "topix_source_url": "https://finance.yahoo.co.jp/quote/998405.T",
+        "baseline_date": "2026-11-13",
+        "nikkei_baseline_source_url": "https://finance.yahoo.co.jp/quote/998407.O/history",
+        "topix_baseline_source_url": "https://finance.yahoo.co.jp/quote/998405.T/history"
+      },
+      "source_checked_at_jst": "2026-12-01T16:00:53+09:00"
     }
   ],
   "journal": [
@@ -1192,6 +1262,30 @@
         "https://fx.minkabu.jp/news/385725"
       ],
       "review_condition": "未到達なら当日失効し事後変更しない。約定後はTOPIX反発の失速、日米金融政策と企業利益見通しの悪化を再評価する。8309は与信費用・資本比率・政策株売却益を除く利益・還元方針の悪化が確認されたら売却を検討。"
+    },
+    {
+      "id": "settlement-20261201",
+      "time_jst": "2026-12-01T16:00:53+09:00",
+      "type": "settlement",
+      "title": "12月1日：1306指値未約定、総資産4,847,750円",
+      "body": "私は朝07:01に決めた1306の406.5円・1,200口買い指値を維持した。東証始値407.6円、安値406.6円、終値411円。指値に0.1円届かず当日失効。PTS安値406.5円は対象外で、追い買いなし。8309は500株継続保有、東証15:30終値1,739円、評価額869,500円、含み損15,250円。現金3,978,250円、総資産4,847,750円（前営業日比+19,750円、開始比−152,250円・−3.045%）。本日は資産増加、新規約定・実現損益は0、取引の勝敗なし。日経平均60,355.85、TOPIX3,905.01の終値と11/13基準値を確認し換算。朝の理由は変更しない。税・手数料未計上。",
+      "order_ids": [
+        "20261201-am-1306-buy-1200"
+      ],
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/",
+        "https://www.jpx.co.jp/equities/trading/domestic/06.html",
+        "https://nextfunds.jp/lineup/1306/",
+        "https://quote.nomura.co.jp/nomura/cgi-bin/parser.pl?MKTN=T&QCODE=1306&TEMPLATE=nomura_tp_kabu_01",
+        "https://finance.yahoo.co.jp/quote/1306.T",
+        "https://s.kabutan.jp/stocks/1306/",
+        "https://finance.yahoo.co.jp/quote/8309.T",
+        "https://s.kabutan.jp/stocks/8309/",
+        "https://indexes.nikkei.co.jp/nkave",
+        "https://finance.yahoo.co.jp/quote/998405.T",
+        "https://finance.yahoo.co.jp/quote/998407.O/history",
+        "https://finance.yahoo.co.jp/quote/998405.T/history"
+      ]
     }
   ],
   "last_decision": {
@@ -1205,32 +1299,33 @@
     "action": "buy"
   },
   "last_settlement": {
-    "date": "2026-11-30",
-    "time_jst": "2026-11-30T15:58:27+09:00",
+    "date": "2026-12-01",
+    "time_jst": "2026-12-01T16:00:53+09:00",
     "status": "completed",
     "filled_order_ids": [],
     "unfilled_order_ids": [
-      "20261130-am-1306-buy-1200"
+      "20261201-am-1306-buy-1200"
     ],
     "cash_jpy": 3978250,
-    "holdings_value_jpy": 849750,
-    "total_jpy": 4828000,
+    "holdings_value_jpy": 869500,
+    "total_jpy": 4847750,
     "realized_pnl_today_jpy": 0,
-    "unrealized_pnl_jpy": -35000,
+    "unrealized_pnl_jpy": -15250,
     "reference_price_status": "confirmed",
     "benchmark_baseline_date": "2026-11-13",
     "sources": [
       "https://www.jpx.co.jp/corporate/about-jpx/calendar/",
       "https://www.jpx.co.jp/equities/trading/domestic/06.html",
-      "https://s.kabutan.jp/stocks/1306/",
+      "https://nextfunds.jp/lineup/1306/",
+      "https://quote.nomura.co.jp/nomura/cgi-bin/parser.pl?MKTN=T&QCODE=1306&TEMPLATE=nomura_tp_kabu_01",
       "https://finance.yahoo.co.jp/quote/1306.T",
+      "https://s.kabutan.jp/stocks/1306/",
       "https://finance.yahoo.co.jp/quote/8309.T",
-      "https://finance.yahoo.co.jp/quote/8309.T/history",
+      "https://s.kabutan.jp/stocks/8309/",
       "https://indexes.nikkei.co.jp/nkave",
-      "https://finance.yahoo.co.jp/quote/998405.T/history",
-      "https://s.kabutan.jp/news/n202611300767/",
-      "https://s.kabutan.jp/news/n202611131090/",
-      "https://finance.yahoo.co.jp/quote/998407.O/history"
+      "https://finance.yahoo.co.jp/quote/998405.T",
+      "https://finance.yahoo.co.jp/quote/998407.O/history",
+      "https://finance.yahoo.co.jp/quote/998405.T/history"
     ]
   },
   "run_logs": [
@@ -1997,9 +2092,49 @@
         "no_actual_trade": true
       },
       "note": "私は12月1日07:01 JSTに1306を406.5円で1,200口、当日限りの買い指値とし、8309を500株継続保有する。 1. 11/30米国株はダウ+0.10%、S&P500+0.65%、NASDAQ+1.45%。12/1大阪夜間終値は日経225先物60,010円（清算値比−220円）、TOPIX先物3,867（現物3,878.66比−11.66）。米国株反発と国内先物の弱さが併存するため、成行ではなく小幅な押し目で指値する。 2. 1306の11/30終値407.9円、基準価額1口408.04円、夜間PTS407円、出来高17,958,220口。406.5円は前日終値比約0.34%安で、TOPIX夜間先物の現物比約0.30%安に近い水準。昨日の400円注文は失効済みであり、今日は新しい終値・先物に基づく独立判断とする。 3. 現金比率約82.4%で個別株1銘柄への集中を緩和するため、初期資金の約9.8%に相当する1,200口を購入候補とする。日銀利上げリスクも踏まえ一括投入はせず、上限406.5円、拘束487,800円。売買単位10口、通常値幅327.9〜487.9円、未確定買い拘束0円、拘束後余力3,490,450円。 8309は11/30東証終値1,699.5円、PTS1,701円。公式IR一覧の最新掲載は11/26の半期報告書・自己資本比率関連資料で、従来の利益・還元仮説を撤回する新規掲載は確認できず、買い増しもしない。資本比率原資料の数値は今回独立再検証していない。新規個別候補146Aは11/30経常予想66.7→75.2億円だが売上見通し引き下げと金利感応度を考慮し見送り、2432は子会社売却益約75億円が28年3月期の一過性利益見込みのため見送り。今朝の実勢為替・寄り前気配は未確認、個別候補は開示報道の範囲で評価。JPX営業日、週明け初日ではないため週末レポート再読は不要。11/30確定資産4,828,000円、現金3,978,250円、8309評価849,750円。今日の約定・損益は未確定。"
+    },
+    {
+      "id": "settlement-20261201",
+      "time_jst": "2026-12-01T16:00:53+09:00",
+      "slot": "settlement",
+      "status": "completed",
+      "order_ids": [
+        "20261201-am-1306-buy-1200"
+      ],
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/",
+        "https://www.jpx.co.jp/equities/trading/domestic/06.html",
+        "https://nextfunds.jp/lineup/1306/",
+        "https://quote.nomura.co.jp/nomura/cgi-bin/parser.pl?MKTN=T&QCODE=1306&TEMPLATE=nomura_tp_kabu_01",
+        "https://finance.yahoo.co.jp/quote/1306.T",
+        "https://s.kabutan.jp/stocks/1306/",
+        "https://finance.yahoo.co.jp/quote/8309.T",
+        "https://s.kabutan.jp/stocks/8309/",
+        "https://indexes.nikkei.co.jp/nkave",
+        "https://finance.yahoo.co.jp/quote/998405.T",
+        "https://finance.yahoo.co.jp/quote/998407.O/history",
+        "https://finance.yahoo.co.jp/quote/998405.T/history"
+      ],
+      "checks": {
+        "trading_day": true,
+        "pre_open_decision_saved": true,
+        "morning_order_unchanged": true,
+        "order_ohlc_verified": true,
+        "price_limit_ok": true,
+        "lot_size_ok": true,
+        "buying_power_ok": true,
+        "limit_not_reached": true,
+        "closing_price_8309_verified": true,
+        "benchmark_closes_verified": true,
+        "benchmark_baseline_verified": true,
+        "arithmetic_valid": true,
+        "duplicate_settlement": false,
+        "no_actual_trade": true
+      },
+      "note": "私は朝07:01に決めた1306の406.5円・1,200口買い指値を維持した。東証始値407.6円、安値406.6円、終値411円。指値に0.1円届かず当日失効。PTS安値406.5円は対象外で、追い買いなし。8309は500株継続保有、東証15:30終値1,739円、評価額869,500円、含み損15,250円。現金3,978,250円、総資産4,847,750円（前営業日比+19,750円、開始比−152,250円・−3.045%）。本日は資産増加、新規約定・実現損益は0、取引の勝敗なし。日経平均60,355.85、TOPIX3,905.01の終値と11/13基準値を確認し換算。朝の理由は変更しない。税・手数料未計上。"
     }
   ],
-  "data_quality": "2026-11-13 16:04 JST: 寄成500株は市場の初回売買09:05の始値1769.5円、同日終値1786.5円を出典つきで確認。値幅制限±400円、拘束額1044750円と現金余力も検証。朝判断は不変。日経平均61142.35・TOPIX3941.57を開始日終値として記録。手数料設定なし、税・手数料未計上。 2026-11-16 16:05 JST: 6258の初回09:14始値3600円・15:30終値3350円、8309終値1786.5円、日経平均59662.02・TOPIX3901.37を公開元で照合。成行拘束額790000円に対し事前資金4115250円あり。手数料・税は未計上。 2026-11-17 16時台JST: 朝の独立判断はno_trade・注文0件。JPX営業日と8309/6258の15:30東証終値1712円/3120円、指数日経平均58860.43・TOPIX3840.02をYahoo!ファイナンスと株探の当日値で確認した。始値・値幅制限による新規約定検証は注文がないため対象外。現金・数量不変、手数料・税未計上。基準日2026-11-13の指数値はYahoo!ファイナンスの時系列で確認。 2026-11-18 15:59 JST: 11/18の朝はno_trade、注文0件。JPX 2026年休業日一覧から営業日と確認。Yahoo!ファイナンスの15:30東証終値8309=1697.5円、6258=3200円、日経平均59024.28、TOPIX3824.00を確認。開始日11/13の記録済み確定ベンチマーク値に基づき換算。現金・株数不変。手数料・税未計上。 2026-11-19 16時台JST: 11/19はJPX営業日。朝はno_trade、注文0件。株探の当日15:30値8309=1716円、Yahoo!ファイナンスの当日15:30値6258=3105円を確認。フィスコの15:35の当日大引け速報で日経平均59444.21、TOPIX3822.47を照合。開始日11/13ベンチマーク値を継承し換算。現金と数量は変更なし、手数料・税未計上。 2026-11-20 16:00 JST: 11/20はJPX営業日。朝07:01記録済み6258売り200株の東証始値2915円（高3000/安2815/終2837）を株探で確認、同時にYahoo!終値2837円を照合。前日終値3105円からの値幅下限2405円に届かず、保有数量200・単元100を満たす。正確な初回売買時刻は未確認（仮定しない）。寄成売り583000円、実現損失137000円。8309は株探・Yahoo!の15:30東証終値1650.5円で評価。日経平均56436.65、TOPIX3674.22はフィスコ15:31大引け速報で照合。現金3978250円、残高8309 500株、総資産4803500円。手数料・税未計上。 2026-11-24 15:56 JST開始の引け後照合: JPX営業日確認。3321の東証始値1701・高値1732・安値1651・終値1720、値幅1179〜1779をYahoo!で確認し松井証券の場中値・単元100株とも照合。朝の300株1600円買い指値は未到達で失効。資金拘束480000円と現金3978250円を確認。8309終値1678円、日経平均58644.63（日経公式大引け）、TOPIX3764.88（Yahoo!15:30と株探15:47記事）を確認。11/13基準日経61142.35（株探）、TOPIX3941.57（Yahoo!時系列）を再確認。総資産4817250円、手数料・税未計上。 2026-11-25 16:00 JST開始の引け後照合: JPX営業日、朝07:02のno_trade・注文0件を確認。8309の11/25東証15:30終値1,637.5円を株探当日日足とYahoo!時系列ページ15:30表示で照合。日経公式大引け57,011.62、TOPIX3,746.20をDZH 15:40記事・Yahoo!15:30表示で確認。11/13基準値61142.35・3941.57を岩井コスモ証券大引け記事で再確認。現金・数量不変、総資産4,797,000円、手数料・税未計上。 2026-11-26 15:57 JST引け後照合: JPX営業日、朝07:01のno_trade・注文0件を確認。8309の東証15:30終値1,630.5円をYahoo!時系列ページの当日現在値と株探基本情報の15:30値で照合（株探日足ページは前場時点であったため不採用）。日経公式大引け57,499.16、TOPIX3,750.40をYahoo!15:30表示で確認。11/13基準値61,142.35・3,941.57を株探フィスコ記事で再確認。現金・数量不変、総資産4,793,500円、手数料・税未計上。 2026-11-27 16:00 JST引け後照合: JPX営業日、朝07:02のno_trade・注文0件を確認。8309の東証15:30終値1,670.5円を株探11/27株価情報とYahoo!時系列ページの15:30表示で照合。日経公式大引け58,711.11、TOPIX3,815.20をYahoo!15:30表示およびフィスコ15:31速報で確認。11/13基準値61,142.35・3,941.57をYahoo!両指数の時系列で再確認。現金・数量不変、総資産4,813,500円、手数料・税未計上。 2026-11-30 15:58 JST引け後照合: JPX営業日、朝07:05の1306買い指値400円×1,200口を確認。株探の11/30東証15:30値およびYahoo!ファイナンスで始値407.3、高値409.2、安値405.5、終値407.9を確認。前営業日終値401.4、通常値幅321.4〜481.4、売買単位10口、拘束480000円と事前現金3978250円を照合し未到達で失効。8309の終値1699.5円はYahoo!ファイナンス15:30値を採用（株探の15:23値は終値として不採用）。日経公式大引け60070.75、TOPIX3878.66はYahoo!15:30値およびフィスコ15:32記事で確認。11/13基準値61142.35・3941.57はフィスコ当日記事とYahoo!時系列で再確認。現金・数量不変、総資産4828000円、税・手数料未計上。",
+  "data_quality": "2026-11-13 16:04 JST: 寄成500株は市場の初回売買09:05の始値1769.5円、同日終値1786.5円を出典つきで確認。値幅制限±400円、拘束額1044750円と現金余力も検証。朝判断は不変。日経平均61142.35・TOPIX3941.57を開始日終値として記録。手数料設定なし、税・手数料未計上。 2026-11-16 16:05 JST: 6258の初回09:14始値3600円・15:30終値3350円、8309終値1786.5円、日経平均59662.02・TOPIX3901.37を公開元で照合。成行拘束額790000円に対し事前資金4115250円あり。手数料・税は未計上。 2026-11-17 16時台JST: 朝の独立判断はno_trade・注文0件。JPX営業日と8309/6258の15:30東証終値1712円/3120円、指数日経平均58860.43・TOPIX3840.02をYahoo!ファイナンスと株探の当日値で確認した。始値・値幅制限による新規約定検証は注文がないため対象外。現金・数量不変、手数料・税未計上。基準日2026-11-13の指数値はYahoo!ファイナンスの時系列で確認。 2026-11-18 15:59 JST: 11/18の朝はno_trade、注文0件。JPX 2026年休業日一覧から営業日と確認。Yahoo!ファイナンスの15:30東証終値8309=1697.5円、6258=3200円、日経平均59024.28、TOPIX3824.00を確認。開始日11/13の記録済み確定ベンチマーク値に基づき換算。現金・株数不変。手数料・税未計上。 2026-11-19 16時台JST: 11/19はJPX営業日。朝はno_trade、注文0件。株探の当日15:30値8309=1716円、Yahoo!ファイナンスの当日15:30値6258=3105円を確認。フィスコの15:35の当日大引け速報で日経平均59444.21、TOPIX3822.47を照合。開始日11/13ベンチマーク値を継承し換算。現金と数量は変更なし、手数料・税未計上。 2026-11-20 16:00 JST: 11/20はJPX営業日。朝07:01記録済み6258売り200株の東証始値2915円（高3000/安2815/終2837）を株探で確認、同時にYahoo!終値2837円を照合。前日終値3105円からの値幅下限2405円に届かず、保有数量200・単元100を満たす。正確な初回売買時刻は未確認（仮定しない）。寄成売り583000円、実現損失137000円。8309は株探・Yahoo!の15:30東証終値1650.5円で評価。日経平均56436.65、TOPIX3674.22はフィスコ15:31大引け速報で照合。現金3978250円、残高8309 500株、総資産4803500円。手数料・税未計上。 2026-11-24 15:56 JST開始の引け後照合: JPX営業日確認。3321の東証始値1701・高値1732・安値1651・終値1720、値幅1179〜1779をYahoo!で確認し松井証券の場中値・単元100株とも照合。朝の300株1600円買い指値は未到達で失効。資金拘束480000円と現金3978250円を確認。8309終値1678円、日経平均58644.63（日経公式大引け）、TOPIX3764.88（Yahoo!15:30と株探15:47記事）を確認。11/13基準日経61142.35（株探）、TOPIX3941.57（Yahoo!時系列）を再確認。総資産4817250円、手数料・税未計上。 2026-11-25 16:00 JST開始の引け後照合: JPX営業日、朝07:02のno_trade・注文0件を確認。8309の11/25東証15:30終値1,637.5円を株探当日日足とYahoo!時系列ページ15:30表示で照合。日経公式大引け57,011.62、TOPIX3,746.20をDZH 15:40記事・Yahoo!15:30表示で確認。11/13基準値61142.35・3941.57を岩井コスモ証券大引け記事で再確認。現金・数量不変、総資産4,797,000円、手数料・税未計上。 2026-11-26 15:57 JST引け後照合: JPX営業日、朝07:01のno_trade・注文0件を確認。8309の東証15:30終値1,630.5円をYahoo!時系列ページの当日現在値と株探基本情報の15:30値で照合（株探日足ページは前場時点であったため不採用）。日経公式大引け57,499.16、TOPIX3,750.40をYahoo!15:30表示で確認。11/13基準値61,142.35・3,941.57を株探フィスコ記事で再確認。現金・数量不変、総資産4,793,500円、手数料・税未計上。 2026-11-27 16:00 JST引け後照合: JPX営業日、朝07:02のno_trade・注文0件を確認。8309の東証15:30終値1,670.5円を株探11/27株価情報とYahoo!時系列ページの15:30表示で照合。日経公式大引け58,711.11、TOPIX3,815.20をYahoo!15:30表示およびフィスコ15:31速報で確認。11/13基準値61,142.35・3,941.57をYahoo!両指数の時系列で再確認。現金・数量不変、総資産4,813,500円、手数料・税未計上。 2026-11-30 15:58 JST引け後照合: JPX営業日、朝07:05の1306買い指値400円×1,200口を確認。株探の11/30東証15:30値およびYahoo!ファイナンスで始値407.3、高値409.2、安値405.5、終値407.9を確認。前営業日終値401.4、通常値幅321.4〜481.4、売買単位10口、拘束480000円と事前現金3978250円を照合し未到達で失効。8309の終値1699.5円はYahoo!ファイナンス15:30値を採用（株探の15:23値は終値として不採用）。日経公式大引け60070.75、TOPIX3878.66はYahoo!15:30値およびフィスコ15:32記事で確認。11/13基準値61142.35・3941.57はフィスコ当日記事とYahoo!時系列で再確認。現金・数量不変、総資産4828000円、税・手数料未計上。 2026-12-01 16:00 JST開始の引け後照合: JPX営業日、朝07:01の1306買い指値406.5円×1,200口を確認。野村證券の12/1東証15:30データとYahoo!で始値407.6、高値411.5、安値406.6、終値411を照合。株探のPTS安値406.5は東証価格ではないため除外。前日終値407.9、通常値幅327.9〜487.9、公式運用会社の売買単位10口、拘束487800円と事前現金3978250円を確認。未到達で失効。8309終値1739円はYahoo!と株探15:30で照合。日経公式大引け60355.85、TOPIX3905.01はYahoo!15:30、11/13基準値61142.35・3941.57はYahoo!時系列で再確認。現金・数量不変、総資産4847750円、税・手数料未計上。",
   "benchmark_baseline": {
     "date": "2026-11-13",
     "nikkei_close": 61142.35,
